@@ -49,7 +49,7 @@ app.get('/api/services', (req, res) => {
 app.get('/api/status', (req, res) => {
     res.json({
         status: "Operational",
-        developer: "Priya Jain",
+        developer: "Sristi Banerjee",
         environment: "Cloud PaaS"
     });
 });
